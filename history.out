@@ -1,0 +1,199 @@
+    1  ls
+    2  ping -c 4 8.8.8.8 >ping.out
+    3  cat ping.out
+    4  dnf --help
+    5  dnf update
+    6  dnf install nginx libcap-ng-utils
+    7  dnf download --help
+    8  dnf download tcpdump --destdir /tmp
+    9  rpm install /tmp/tc[dump-4.99.5-1.red80.x86_64.rpm
+   10  rpm -f /tmp/tc[dump-4.99.5-1.red80.x86_64.rpm
+   11  rpm -i /tmp/tc[dump-4.99.5-1.red80.x86_64.rpm
+   12  rpm -i /tmp/tcpdump-4.99.5-1.red80.x86_64.rpm
+   13  dnf history --help
+   14  dnf history --help | less
+   15  dnf history | less
+   16  dnf history > dnf.out
+   17  mnt --help
+   18  lsblk
+   19  restart
+   20  reset
+   21  lsblk
+   22  lsblk --help | less
+   23  lsblk -a
+   24  lsblk
+   25  fdisk -l
+   26  parted
+   27  parted /dev/sdb
+   28  fdisk -l
+   29  parted /dev/sdb
+   30  reboot
+   31  lsblk -a
+   32  mkdir /mephi-web
+   33  mount /dev/sdb1 /mephi-web
+   34  fdisk -l
+   35  parted
+   36  parted /dev/sdb
+   37  parted
+   38  parted /dev/sdb
+   39  fdisk-l
+   40  fdisk -l
+   41  fdisk /dev/sdb
+   42  mkfs.ext4 /dev/sdb1
+   43  fdisk /dev/sdb
+   44  parted /dev/sdb
+   45  mkdir -p /mephi-web
+   46  mount /dev/sdb1 /mephi-web
+   47  df -hT
+   48  vi /etc/fstab
+   49  less /etc/fstab
+   50  nano /etc/fstab
+   51  parted /dev/sdb
+   52  fpart -l
+   53  fdisk -l
+   54  fdisk -l | less
+   55  fdisk -l | less | grep "55c9"
+   56  fdisk -l | less | grep "55c9" | less
+   57  fdisk -l | less | grep -p "55c9" | less
+   58  fdisk -l | less
+   59  nano /etc/fstab
+   60  less /etc/fstab
+   61  mount /dev/sdb1 /mephi-web
+   62  nginx --help
+   63  nginx -help
+   64  nginx
+   65  ls /etc/nginx
+   66  nano /etc/nginx
+   67  nano /etc/nginx/nginx.conf
+   68  ps --no-headers -o comm 1
+   69  echo "Inpiut" > /etc/systemd/system/nginx.service
+   70  nano /etc/systemd/system/nginx.service
+   71  systemctl daemon-reload
+   72  journalctl -u nginx
+   73  reboot
+   74  reboot
+   75  nano /etc/fstab
+   76  reboot
+   77  fdisk -l
+   78  nano /etc/fstab
+   79  reboot
+   80  ls -l /data/mephi-2026
+   81  chown :developers /data/mephi-2026
+   82  chmod 664 /data/mephi-2026
+   83  ls -l /data/mephi-2026
+   84  ls -l /data/mephi-2026/test.out
+   85  ls -l /data/mephi-2026
+   86  chown user1:developers /data/mephi-2026
+   87  ls -l /data/mephi-2026
+   88  ls -l /data
+   89  chown :developers /data/mephi-2026
+   90  ls -l /data
+   91  chown root /data/mephi-2026
+   92  ls -l /data
+   93  chmod 664 /data/*
+   94  ls -l /data/mephi-2026
+   95  rm /data/mephi-2026 -rf
+   96  mkdir -m 664 /data/mephi-2026
+   97  ls -l /data/mephi-2026
+   98  ls -a
+   99  ls -al /data/mephi-2026
+  100  ls -al /data
+  101  chmod 664 /data
+  102  ls -al /data
+  103  chown :developers /data/mephi-2026
+  104  ls -al /data
+  105  su -c "echo 'Test' > /data/mephi-2026/test.out" user1
+  106  echo 'Test' > /data/mephi-2026/test.out
+  107  su -c "ls /data/mephi-2026/test.out" user1
+  108  chown root:developers /data/mephi-2026
+  109  chmod 2770 /data/mephi-2026
+  110  setfacl -v
+  111  setfacl g:curators:rx /data/mephi-2026
+  112  setfacl -m g:curators:rx /data/mephi-2026
+  113  setfacl -m g::urx /data/mephi-2026
+  114  setfacl -d -m u::rwx,g::rwx,g:curators:rx,o::--- /data/mephi-2026
+  115  getfacl -m /data/mephi-2026
+  116  getfacl /data/mephi-2026
+  117  sudo -u user1 cat test.out
+  118  sudo -u user1 cat /data/mephi-2026/test.out
+  119  sudo -u user1 ls -l /data/mephi-2026
+  120  useradd -help
+  121  useradd -m -g developers -u 5501 user1
+  122  userdel user1 user2 user3
+  123  userdel user1,user2,user3
+  124  userdel user1
+  125  userdel user2
+  126  userdel user3
+  127  useradd -m -g developers -u 5501 user1
+  128  useradd -m -g developers -u 5502 user2
+  129  useradd -m -g developers -u 5503 user3
+  130  getfacl /data/mephi-2026
+  131  sudo -u user1:developers ls -l /data/mephi-2026
+  132  sudo -u user1 ls -l /data/mephi-2026
+  133  sudo -u curator1 cat /data/mephi-2026/test.out
+  134  sudo -u user1 echo "Test2" > /data/mephi-2026/test2.out
+  135  sudo -u user2 ls /data/mephi-2026/test2.out
+  136  sudo -u curator ls /data/mephi-2026/test2.out
+  137  sudo -u curator1 ls /data/mephi-2026/test2.out
+  138  sudo -u user1 ls /data/mephi-2026/test2.out
+  139  ls /data/mephi-2026
+  140  ls -l /data/mephi-2026/test2.out
+  141  ls -l /data/mephi-2026/test.out
+  142  sudo -u user1 cat /data/mephi-2026/test2.out
+  143  sudo -u user2 cat /data/mephi-2026/test2.out
+  144  sudo -u curator1 cat /data/mephi-2026/test2.out
+  145  cat /data/mephi-2026/test2.out
+  146  setfacl -m g:developers:x g:curators:x /data
+  147  getfacl /data
+  148  setfacl -m g:developers:x g:curators:x data
+  149  setfacl -m g:developers:x,g:curators:x /data
+  150  getfacl /data
+  151  sudo -u curator1 cat /data/mephi-2026/test2.out
+  152  sudo -u user2 cat /data/mephi-2026/test2.out
+  153  sudo -u user1 cat /data/mephi-2026/test2.out
+  154  useradd noaccesstester
+  155  sudo -u noaccesstester cat /data/mephi-2026/test2.out
+  156  ls -l tcpdump
+  157  tcpdump -v
+  158  tcpdump -version
+  159  tcpdump -ver
+  160  chmod u+s /usr/bin/tcpdump
+  161  ld /usr/bin
+  162  ls /usr/bin
+  163  ls /usr/bin | less
+  164  clear
+  165  whereis tcpdump
+  166  chmod u+s /usr/sbin/tcpdump
+  167  sudo -u user1 tcpdump
+  168  shutdown
+  169  time
+  170  shutdown -c
+  171  quit
+  172  exit
+  173  journalctl -xb | less
+  174  reboot
+  175  ls/
+  176  fdisk -l
+  177  ls /
+  178  ls
+  179  ls /mnt
+  180  dnf install open-vm-tools
+  181  vmware-hgfsclient
+  182  ls -la /mnt
+  183  ls -la /mnt/hgfs
+  184  vmhgfs-fuse .host:/ /mnt/hgfs -o allow_other
+  185  ls -la /mnt/hgfs
+  186  ls -la /mnt/hgfs/REDOS-Lab
+  187  ls
+  188  cp ./* /mnt/hgfs/REDOS-Lab
+  189  ls -la /mnt/hgfs/REDOS-Lab
+  190  nano /etc/security/access.conf
+  191  nano /etc/pam.d/login
+  192  nano /etc/login.defs
+  193  chage -M 90 user1
+  194  chage -M 90 user2
+  195  chage -M 90 user3
+  196  chage -M 90 curator1
+  197  chage -M 90 curator2
+  198  nano /etc/security/pwquality.conf
+  199  history > history.out

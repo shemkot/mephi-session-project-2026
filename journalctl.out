@@ -1,0 +1,16 @@
+дек 01 00:16:52 mephi-2026.domain.local systemd[1]: Started nginx.service - Nginx.
+дек 01 00:16:52 mephi-2026.domain.local systemd[1]: nginx.service: Deactivated successfully.
+дек 01 00:28:37 mephi-2026.domain.local systemd[1]: Started nginx.service - Nginx.
+дек 01 00:28:37 mephi-2026.domain.local nginx[1463]: nginx: [emerg] open() "/run/nginx.pid" failed (13: Permission denied)
+дек 01 00:28:37 mephi-2026.domain.local systemd[1]: nginx.service: Main process exited, code=exited, status=1/FAILURE
+дек 01 00:28:37 mephi-2026.domain.local systemd[1]: nginx.service: Failed with result 'exit-code'.
+дек 01 00:29:17 mephi-2026.domain.local systemd[1]: Started nginx.service - Nginx.
+дек 01 00:29:17 mephi-2026.domain.local nginx[1476]: nginx: [emerg] open() "/run/nginx.pid" failed (13: Permission denied)
+дек 01 00:29:17 mephi-2026.domain.local systemd[1]: nginx.service: Main process exited, code=exited, status=1/FAILURE
+дек 01 00:29:18 mephi-2026.domain.local systemd[1]: nginx.service: Failed with result 'exit-code'.
+дек 01 00:44:02 mephi-2026.domain.local systemd[1]: Started nginx.service - Nginx.
+дек 01 00:44:02 mephi-2026.domain.local systemd[1]: nginx.service: Deactivated successfully.
+дек 01 00:53:56 mephi-2026.domain.local systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+дек 01 00:53:56 mephi-2026.domain.local nginx[1753]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+дек 01 00:53:56 mephi-2026.domain.local nginx[1753]: nginx: configuration file /etc/nginx/nginx.conf test is successful
+дек 01 00:53:56 mephi-2026.domain.local systemd[1]: Started nginx.service - The nginx HTTP and reverse proxy server.

@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Server: nginx/1.30.7
+Date: Mon, 30 Nov 2026 22:42:45 GMT
+Content-Type: text/html
+Content-Length: 27
+Last-Modified: Mon, 30 Nov 2026 22:20:06 GMT
+Connection: keep-alive
+ETag: "6b0df696-1b"
+Accept-Ranges: bytes
+
+Hello from Student: 265326
